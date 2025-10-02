@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <%- include('partials/sinheader.ejs') %>
+    <div class="container">
+      <!-- Introduction About the blog -->
+      <div class="intro">
+        <p>
+          Welcome to WEBLOG, your personal space to share, explore, and create.
+          Whether you're a seasoned writer or just starting out, this platform
+          gives you the power to create your own posts, refine your drafts, and
+          manage your content with ease. Dive into a collection of posts,
+          discover new voices, and become a part of our growing community.
+        </p>
+        <div class="logo">
+          <h1><span>WE</span>BLOG</h1>
+          <button class="start">Get Started</button>
+        </div>
+      </div>
+
+      <!-- What we Offer -->
+
+      <!-- Resent Posts -->
+    </div>
+
+    <div class="loginsign">
+      <form action="/submit" method="post">
+        <h1 class="auth_log">Sing Up</h1>
+        <label for="">First Name:</label>
+        <input type="text" name="fname" required />
+        <label for="">Middle Name (Optional):</label>
+        <input type="text" name="mname" required />
+        <label for="">Last Name:</label>
+        <input type="text" name="lname" required />
+        <label for="">Email:</label>
+        <input type="text" name="email" required />
+        <label for="">Password:</label>
+        <input type="password" name="Password" required />
+        <label for="">Confirm Password:</label>
+        <input type="password" name="confirm" required />
+        <button>Submit</button>
+        <p>Already have an account <a class="account">Sing in</a></p>
+      </form>
+    </div>
+
+    <div class="haveAccount">
+      <form action="/login" method="post">
+        <h1 class="auth_log">Sing In</h1>
+        <label for="">Username: </label>
+        <input type="text" name="userName" required />
+        <label for="">Password: </label>
+        <input type="password" name="passWord" required />
+        <button>Login</button>
+      </form>
+    </div>
+
+    <div class="navigate">
+      <li class="blog">
+        <span>WE</span>blog <span class="times">&times;</span>
+      </li>
+      <div class="navig">
+        <h5 class="Home"><a>Home</a></h5>
+        <h5 class="sing-login"><a>Sign Up / Sing In</a></h5>
+      </div>
+      <p>Disclaimer 🧏‍♀️</p>
+      <p>
+        This site is a personal project used exclusively for practicing backend
+        development (Node.js/Express.js) and is not intended for public use or
+        data storage.
+      </p>
+    </div>
+    
+    <div class="layout">&times;</div>
+
+
+    <div class="out">
+      <p>
+        
+      </p>
+    </div>
+
+    <%- include("partials/footer.ejs") %>
+
+    <script src="script/index.js"></script>
+  </body>
+</html>
+
+
+

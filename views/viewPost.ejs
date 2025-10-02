@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <%- include('partials/header.ejs') %> <% if(locals.Post){ %>
+
+    <P class="post"><%= Post %></P>
+
+    <% } else {%>
+    <h1 class="no-post">There is no post at the moment.</h1>
+    <% } %>
+
+    <div class="navigate">
+      <li class="blog">
+        <span>WE</span>blog <span class="times main-times">&times;</span>
+      </li>
+      <div class="navig">
+        <h5 class="Home main-hm"><a href="/home">Home</a></h5>
+        <h5 class="main-hm"><a href="/post">Posts</a></h5>
+      </div>
+      <p>Disclaimer 🧏‍♀️</p>
+      <p>
+        This site is a personal project used exclusively for practicing backend
+        development (Node.js/Express.js) and is not intended for public use or
+        data storage.
+      </p>
+    </div>
+
+    <script src="script/index.js"></script>
+
+    <%- include('partials/footer.ejs') %>
+  </body>
+</html>

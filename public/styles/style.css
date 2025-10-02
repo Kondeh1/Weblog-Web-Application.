@@ -1,0 +1,435 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f8f8;
+  overflow-x: hidden;
+}
+
+.nav {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 1rem 1.5rem;
+  width: 100%;
+  list-style: none;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-post {
+  color: #cad0d4;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+}
+
+.post {
+  margin: 15px;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.nav li {
+  margin: 0 15px;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.blog {
+  color: blue;
+  position: absolute;
+  left: 5%;
+  font-weight: 900;
+  font-size: 1.7rem;
+}
+
+span {
+  color: #28a745;
+}
+
+li a {
+  text-decoration: none;
+  color: #333333;
+  transition: color 0.3s;
+}
+
+li a:hover {
+  color: #007bff;
+}
+
+.container {
+  padding: 3rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.intro {
+  display: flex;
+  background-color: #6c757d;
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+.intro p {
+  flex-grow: 1;
+  width: 50%;
+  background-color: #e9ecef;
+  color: #333333;
+  padding: 30px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 20px;
+  color: white;
+}
+
+.logo h1 {
+  text-align: center;
+  color: blue;
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.start {
+  position: static;
+  font-size: 1.5rem;
+  padding: 10px 20px;
+  border-radius: 15px;
+  background-color: blue;
+  color: white;
+  border: none;
+}
+
+.start:hover {
+  background-color: white;
+  color: blue;
+  border: 3px solid blue;
+}
+
+.layout {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  backdrop-filter: blur(3px);
+  background-color: rgba(0, 0, 0, 0.6);
+  font-size: 3rem;
+  display: flex;
+  justify-content: end;
+  color: white;
+  padding-right: 30px;
+  cursor: pointer;
+}
+
+.loginsign,
+.haveAccount {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 2rem;
+  border-radius: 5px;
+  box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  max-width: 90vw;
+}
+
+.haveAccount {
+  width: 300px;
+}
+
+.haveAccount button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+  width: 100px;
+  margin-top: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+}
+
+.haveAccount button:hover {
+  color: blue;
+  background-color: white;
+  border: 3px solid blue;
+}
+
+.haveAccount label {
+  font-weight: 600;
+}
+
+.auth_log {
+  text-align: center;
+}
+
+label {
+  display: block;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.loginsign,
+.layout,
+.haveAccount {
+  visibility: hidden;
+}
+
+input {
+  width: 100%;
+  max-width: 300px;
+  height: 30px;
+}
+
+.loginsign button {
+  background-color: blue;
+  padding: 5px;
+  font-size: 1.5rem;
+  margin-top: 15px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.loginsign button:hover {
+  background-color: white;
+  color: blue;
+  border: 3px solid blue;
+}
+
+.loginsign p {
+  margin-top: 5px;
+  font-size: 20px;
+}
+
+.account {
+  color: blue;
+  cursor: pointer;
+}
+
+.posting {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+  padding: 20px;
+}
+
+
+
+.createPost {
+  font-size: 2rem;
+  width: 230px;
+  padding: 30px;
+  margin: 15px;
+  background-color: blue;
+  border: 3px solid white;
+  color: white;
+}
+
+.createPost:hover {
+  background-color: white;
+  color: blue;
+  border: 3px solid blue;
+}
+.postContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  visibility: hidden;
+}
+
+.hm {
+  cursor: pointer;
+}
+.postContainer button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  width: 200px;
+  font-weight: 700;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+}
+
+.postContainer button:hover {
+  background-color: white;
+  color: blue;
+  border: 3px solid blue;
+}
+
+textarea {
+  display: block;
+  border-radius: 10px;
+}
+
+.Heading,
+.Content {
+  width: 400px;
+}
+
+.Content {
+  height: 400px;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+}
+
+.navi {
+  visibility: hidden;
+}
+
+@media (min-width: 768px) {
+  .menu-toggle {
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 768px) {
+  .intro {
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+  }
+
+  .intro p {
+    width: 100%;
+    padding: 20px;
+    order: 2;
+  }
+
+  .logo {
+    width: 100%;
+    padding: 10px;
+    order: 1;
+  }
+
+  .logo h1 {
+    font-size: 2.5rem;
+  }
+
+  .posting {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .createPost {
+    width: 80vw;
+    margin: 15px 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .navbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .loginsign {
+    width: 350px;
+  }
+
+  .loginsign p {
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .nav-home,
+  .nav-log {
+    visibility: hidden;
+  }
+
+  .pop {
+    font-weight: 900;
+  }
+
+  .navigate {
+    position: absolute;
+    width: 50vw;
+    height: 100vh;
+    background-color: white;
+    top: 0;
+    text-align: center;
+    /* visibility: visible; */
+  }
+
+  .blog {
+    margin-top: 30px;
+    list-style: none;
+  }
+
+  .navig {
+    margin-top: 90px;
+  }
+
+  h5 a {
+    text-decoration: none;
+    color: blue;
+    line-height: 30px;
+  }
+  .navigate p {
+    font-weight: lighter;
+    color: #6c757d;
+    margin: 10px;
+    overflow: hidden;
+  }
+
+  .times {
+    color: black;
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 20px;
+  }
+
+  .createPost {
+    width: 230px;
+    overflow-x: hidden;
+  }
+
+  .main-page {
+    width: 340px;
+  }
+
+  .out{
+  visibility: hidden;
+}
+}

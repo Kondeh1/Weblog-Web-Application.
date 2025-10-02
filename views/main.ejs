@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <%- include('partials/header.ejs') %>
+    <div class="posting">
+      <button class="createPost PostCreate">Create Post</button>
+      <a href="/view">
+        <button name="view" class="createPost" id="view_Post">
+          View your Post
+        </button></a
+      >
+    </div>
+
+    <div class="layout">&times;</div>
+
+    <div class="postContainer">
+      <form action="/post" method="post">
+        <textarea
+          name="heading"
+          id="textArea"
+          class="Heading main-page"
+          placeholder="Heading"
+        ></textarea>
+
+        <textarea
+          name="context"
+          class="Content main-page"
+          id="create-post"
+          placeholder="Write in you post in here"
+        ></textarea>
+        <button>Post</button>
+      </form>
+    </div>
+
+    <div class="navigate">
+      <li class="blog">
+        <span>WE</span>blog <span class="times main-times">&times;</span>
+      </li>
+      <div class="navig">
+        <h5 class="Home main-hm"><a>Home</a></h5>
+        <h5 class="main-hm"><a href="/post">Posts</a></h5>
+      </div>
+      <p>Disclaimer 🧏‍♀️</p>
+      <p>
+        This site is a personal project used exclusively for practicing backend
+        development (Node.js/Express.js) and is not intended for public use or
+        data storage.
+      </p>
+
+      <div class="logOut">
+        <h5 class="log-Out"><a href="/logout">Sing Out &#9167;</a></h5>
+      </div>
+    </div>
+
+
+    <script src="script/index.js"></script>
+
+    <%- include('partials/footer.ejs') %>
+  </body>
+</html>
