@@ -3,7 +3,7 @@ import bodyParser from "body-parser";
 import fs from "fs";
 
 const blogApp = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 blogApp.use(express.static("public"));
 
@@ -86,13 +86,11 @@ blogApp.get("/home", (req, res) => {
 });
 
 blogApp.get("/post", (req, res) => {
-  // res.render("viewPost.ejs");
   let read = fs.readFile("contents.txt", "utf8", (err, data) => {
     if (err) {
       console.log("An error occure when loading the file.", err);
     }
 
-    // console.log("file load successfully", data);
     res.render("ViewPost.ejs", {
       Post: data,
     });
